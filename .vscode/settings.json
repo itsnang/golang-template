@@ -1,0 +1,4 @@
+{
+  "go.buildTags": "wireinject",
+  "go.testTags": "wireinject"
+}
